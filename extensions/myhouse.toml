@@ -1,5 +1,5 @@
 id = "myhouse"
-version = "1.4"
+version = "1.5"
 author = "Dario Ilardi"
 author_url = "https://github.com/darioila"
 
@@ -7,8 +7,8 @@ license = "GPL-3.0-or-later"
 
 repository = "https://github.com/darioila/myHouse"
 
-download = "https://github.com/darioila/myHouse/releases/download/v1.4/myhouse.zip"
-sha256 = "4866ec04776a12bc57a72c504b757f02d81e28e11d1ebf00e4c99c7bdf2ca3d8"
+download = "https://github.com/darioila/myHouse/releases/download/v1.5/myhouse.zip"
+sha256 = "a534b97f72b3fcd1f13115690e90a6f0fef8c20bb27f83c85596c5590d0dc2b6"
 
 ingetrazo = "0.5.11"
 
