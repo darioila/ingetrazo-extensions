@@ -18,7 +18,6 @@ screenshot = "myhouse.png"
 [name]
 es = "MyHouse"
 en = "MyHouse"
-
 [summary]
-es = "Herramientas de modelado arquitectónico: configuración de plantas, cronogramas, elementos estándar, códigos de identificación y etiquetas, datos IFC, muros, losas, puertas, ventanas, escaleras, rampas, techos, vigas, columnas, arcos, bóvedas, barandillas, cercas, cimientos, terreno (incluidas excavaciones, terrazas y carreteras) y niveles de elevación reales del proyecto."
-en = "Architectural modeling tools: story settings, schedules, standard elements, ID codes and labels, IFC data, walls, slabs, doors, windows, stairs, ramps, roofs, beams, columns, arches, vaults, railings, fences, foundations, terrain (including excavations, terracing, and roads), and actual project elevation levels."
+es = "Herramientas de modelado arquitectónico: plantas, datos IFC, muros, losas, puertas, ventanas, escaleras, rampas, techos, vigas, columnas, barandillas, terreno (excavaciones, terrazas, carreteras) y niveles de elevación reales."
+en = "Architectural modeling tools: story settings, schedules, IFC data, walls, slabs, doors, windows, stairs, ramps, roofs, beams, columns, arches, railings, foundations, terrain (excavations, terracing, roads) and real elevation levels."
