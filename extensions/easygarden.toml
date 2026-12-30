@@ -8,7 +8,7 @@ download = "https://github.com/darioila/easygarden/releases/download/1.1/easyGar
 sha256 = "96abca4ad6ac6dc16d3c277ad3679186c1db9cbaf6fc50ffaf6c95f31615103f"
 ingetrazo = "0.6.6"
 tags = ["architecture", "terrain"]
-
+screenshot = "easygarden.jpeg"
 [name]
 es = "easyGarden"
 en = "easyGarden"
