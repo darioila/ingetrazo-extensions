@@ -1,0 +1,18 @@
+id = "easygarden"
+version = "1.1"
+author = "Dario Ilardi"
+author_url = "https://github.com/darioila"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/darioila/easygarden"
+download = "https://github.com/darioila/easygarden/releases/download/1.1/easyGarden.zip"
+sha256 = "883f00df4f3ca406a4261e9bc0455876a5af6ac2e592547d727fc9f6e726aa4b"
+ingetrazo = "0.6.6"
+tags = ["architecture", "terrain"]
+
+[name]
+es = "easyGarden"
+en = "easyGarden"
+
+[summary]
+es = "Herramientas para el diseño de jardines: tierra, caminos, setos, muros y vallas, y otras herramientas para el diseño de jardines."
+en = "Tools for garden design: terrain, paths, hedges, walls and fences, and other elements for garden design."
